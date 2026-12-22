@@ -1,0 +1,6 @@
+# Legacy route redirects
+/hakkimizda  /hakkinda            301
+/ekranlar    /uygulama-ekranlari  301
+
+# SPA fallback routing (Netlify & Cloudflare Pages)
+/*           /index.html          200

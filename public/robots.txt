@@ -1,0 +1,6 @@
+# BEÜN Academy Web — robots.txt
+# Canlı özel alan adı tanımlandığında aşağıdaki Sitemap URL'sini güncelleyin.
+User-agent: *
+Allow: /
+
+Sitemap: https://beun-academy.pages.dev/sitemap.xml
